@@ -1,6 +1,6 @@
 # forge-mcp Security Boundary
 
-## v0.1.0 is strictly read-only.
+## v0.1.1 is strictly read-only.
 
 ## Forge / forge-mcp separation
 
@@ -58,7 +58,7 @@ Every file read resolves through `safe_join()`, which verifies the resolved path
 - Environment variables or credentials
 - Nexus passwords
 - Host filesystem paths beyond the Forge root
-- Generated-project directories (v0.1.0)
+- Generated-project directories (v0.1.1)
 - Forge's `.venv/`, `dist/`, `__pycache__/`
 
 ## Error handling

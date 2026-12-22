@@ -1,4 +1,4 @@
-# forge-mcp v0.1.0 Tool Contract
+# forge-mcp v0.1.1 Tool Contract
 
 All tools are read-only. No write tools exist.
 
@@ -82,4 +82,4 @@ All errors return: `{"error": {"code": "ERROR_CODE", "message": "..."}}`
 
 ## Tool count guarantee
 
-Exactly 10 tools in v0.1.0. Verified by `tests/test_tool_contract.py`.
+Exactly 10 tools in v0.1.1. Verified by `tests/test_tool_contract.py`.
