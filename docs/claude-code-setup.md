@@ -3,7 +3,8 @@
 ## 1. Install forge-mcp
 
 ```bash
-cd /srv/workspaces/projects/portfolio/forge-mcp
+git clone https://github.com/qmcclellan/forge-mcp.git
+cd forge-mcp
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e .
@@ -13,10 +14,12 @@ pip install -e .
 
 ```bash
 forge-mcp --version
-# forge-mcp 0.1.0
+# forge-mcp 0.1.1
 ```
 
 ## 3. Configure Claude Code
+
+Replace `/path/to/forge-mcp` and `/path/to/forge` below with the folders on your machine. You need your own clone of [Forge](https://github.com/qmcclellan/forge).
 
 Add forge-mcp to your Claude Code MCP configuration. See `examples/claude-code.mcp.json` for the template.
 
@@ -26,10 +29,10 @@ In your Claude Code settings (or `.claude/mcp.json`):
 {
   "mcpServers": {
     "forge-mcp": {
-      "command": "/srv/workspaces/projects/portfolio/forge-mcp/.venv/bin/forge-mcp",
+      "command": "/path/to/forge-mcp/.venv/bin/forge-mcp",
       "args": [],
       "env": {
-        "FORGE_REPOSITORY_ROOT": "/srv/workspaces/projects/portfolio/forge"
+        "FORGE_REPOSITORY_ROOT": "/path/to/forge"
       }
     }
   }
@@ -42,8 +45,8 @@ Or pass the root via `--forge-root`:
 {
   "mcpServers": {
     "forge-mcp": {
-      "command": "/srv/workspaces/projects/portfolio/forge-mcp/.venv/bin/forge-mcp",
-      "args": ["--forge-root", "/srv/workspaces/projects/portfolio/forge"]
+      "command": "/path/to/forge-mcp/.venv/bin/forge-mcp",
+      "args": ["--forge-root", "/path/to/forge"]
     }
   }
 }
@@ -52,8 +55,7 @@ Or pass the root via `--forge-root`:
 ## 4. Verify the server starts
 
 ```bash
-FORGE_REPOSITORY_ROOT=/srv/workspaces/projects/portfolio/forge \
-  forge-mcp --forge-root /srv/workspaces/projects/portfolio/forge
+forge-mcp --forge-root /path/to/forge
 # Should hang waiting for MCP input — Ctrl-C to stop
 ```
 

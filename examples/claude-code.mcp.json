@@ -1,10 +1,10 @@
 {
   "mcpServers": {
     "forge-mcp": {
-      "command": "/srv/workspaces/projects/portfolio/forge-mcp/.venv/bin/forge-mcp",
+      "command": "/path/to/forge-mcp/.venv/bin/forge-mcp",
       "args": [],
       "env": {
-        "FORGE_REPOSITORY_ROOT": "/srv/workspaces/projects/portfolio/forge"
+        "FORGE_REPOSITORY_ROOT": "/path/to/forge"
       }
     }
   }
